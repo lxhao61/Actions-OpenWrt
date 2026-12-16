@@ -47,6 +47,10 @@ git clone https://github.com/sbwml/luci-app-mentohust.git package/chajian/mentoh
 #git clone https://github.com/maxmib/luci-app-msd-lite.git package/chajian/msd_lite
 git clone https://github.com/gtolog/openwrt-msd_lite.git package/chajian/msd_lite
 
+# 拉取 rtp2httpd、luci-app-rtp2httpd
+#git clone https://github.com/stackia/rtp2httpd.git package/chajian/rtp2httpd
+git clone https://github.com/xuanranran/openwrt-rtp2httpd.git package/chajian/rtp2httpd
+
 # 拉取 OpenAppFilter、luci-app-oaf
 git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppFilter
 
@@ -66,9 +70,9 @@ git clone https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community.git pa
 git clone https://github.com/Palatis/luci-app-temp-status.git package/chajian/status/luci-app-temp-status
 
 # 拉取 luci-theme-argon
-#git clone https://github.com/jerrykuku/luci-theme-argon.git -b master package/chajian/argon/luci-theme-argon
+#git clone https://github.com/jerrykuku/luci-theme-argon.git package/chajian/argon/luci-theme-argon
 # 拉取 luci-app-argon-config
-#git clone https://github.com/jerrykuku/luci-app-argon-config.git -b master package/chajian/argon/luci-app-argon-config
+#git clone https://github.com/jerrykuku/luci-app-argon-config.git package/chajian/argon/luci-app-argon-config
 # 拉取 luci-theme-argon、luci-app-argon-config
 git clone https://github.com/sbwml/luci-theme-argon.git -b openwrt-25.12-legacy package/chajian/argon
 
