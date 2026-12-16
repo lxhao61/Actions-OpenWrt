@@ -49,6 +49,13 @@ rm -rf package/feeds/luci/luci-app-tailscale-community
 # 拉取新的 luci-app-tailscale-community
 git clone https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community.git package/chajian/tailscale
 
+# 拉取 luci-theme-aurora
+git clone https://github.com/eamonxg/luci-theme-aurora.git package/chajian/aurora/luci-theme-aurora
+# 拉取 luci-app-aurora-config
+git clone https://github.com/eamonxg/luci-app-aurora-config.git package/chajian/aurora/luci-app-aurora-config
+# 拉取 luci-theme-aurora（自带简易 config 配置）
+#git clone https://github.com/SundayRX/luci-theme-aurora.git package/chajian/aurora
+
 # 特殊的替换配置
 ## 删除自带的 golang
 rm -rf feeds/packages/lang/golang
@@ -101,7 +108,7 @@ merge_package main https://github.com/Lienol/openwrt-package.git feeds/luci/appl
 sed -i 's/192.168.1.1/192.168.6.1/g' package/base-files/files/bin/config_generate
 
 # 修改默认主题
-#sed -i 's/luci-theme-bootstrap/luci-theme-material/g' feeds/luci/collections/luci-light/Makefile
+sed -i 's/luci-theme-bootstrap/luci-theme-aurora/g' feeds/luci/collections/luci-light/Makefile
 
 # 修改主机名
 sed -i "s/hostname='.*'/hostname='D2'/g" package/base-files/files/bin/config_generate

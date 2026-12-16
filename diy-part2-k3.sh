@@ -55,6 +55,16 @@ rm -rf package/feeds/packages/open-app-filter
 # 拉取新的 OpenAppFilter、luci-app-oaf
 git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppFilter
 
+# 删除自带的 rtp2httpd
+rm -rf feeds/packages/net/rtp2httpd
+rm -rf package/feeds/packages/rtp2httpd
+# 删除自带的 luci-app-rtp2httpd
+rm -rf feeds/luci/applications/luci-app-rtp2httpd
+rm -rf package/feeds/luci/luci-app-rtp2httpd
+# 拉取新的 rtp2httpd、luci-app-rtp2httpd
+#git clone https://github.com/stackia/rtp2httpd.git package/chajian/rtp2httpd
+git clone https://github.com/xuanranran/openwrt-rtp2httpd.git package/chajian/rtp2httpd
+
 # 拉取 luci-app-socat
 git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
 
@@ -74,9 +84,9 @@ rm -rf package/feeds/luci/luci-theme-argon
 rm -rf feeds/luci/applications/luci-app-argon-config
 rm -rf package/feeds/luci/luci-app-argon-config
 # 拉取新的 luci-theme-argon
-#git clone https://github.com/jerrykuku/luci-theme-argon.git -b master package/chajian/argon/luci-theme-argon
+#git clone https://github.com/jerrykuku/luci-theme-argon.git package/chajian/argon/luci-theme-argon
 # 拉取新的 luci-app-argon-config
-#git clone https://github.com/jerrykuku/luci-app-argon-config.git -b master package/chajian/argon/luci-app-argon-config
+#git clone https://github.com/jerrykuku/luci-app-argon-config.git package/chajian/argon/luci-app-argon-config
 # 拉取新的 luci-theme-argon、luci-app-argon-config
 git clone https://github.com/sbwml/luci-theme-argon.git -b openwrt-25.12-legacy package/chajian/argon
 
