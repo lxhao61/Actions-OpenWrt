@@ -79,8 +79,6 @@ git clone https://github.com/sbwml/luci-theme-argon.git -b openwrt-25.12-legacy 
 # 特殊的替换配置
 ## 删除自带的 golang
 rm -rf feeds/packages/lang/golang
-## 删除自带的 lua
-rm -rf feeds/packages/lang/lua
 ## 删除 passwall 自带的 naiveproxy
 #rm -rf package/chajian/passwall-packages/naiveproxy
 ## 删除自带的 luci-app-firewall
@@ -112,8 +110,6 @@ merge_package openwrt-25.12 https://github.com/immortalwrt/immortalwrt.git packa
 merge_package openwrt-25.12 https://github.com/immortalwrt/immortalwrt.git package/network/utils package/network/utils/fullconenat-nft
 ## 提取 golang（如上 xray-core 要求升级到 27.x）
 merge_package master https://github.com/openwrt/packages.git feeds/packages/lang lang/golang
-## 提取 lua（解决 prosody 依赖报错问题）
-merge_package openwrt-25.12 https://github.com/openwrt/packages.git feeds/packages/lang lang/lua
 ## 提取 naiveproxy（解决因更新滞后引发的编译报错问题）
 #merge_package main https://github.com/kenzok8/jell.git package/chajian/passwall-packages naiveproxy
 ## 提取 pcre（当前 luci-app-nginx-pingos 需要）
