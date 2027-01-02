@@ -35,6 +35,10 @@ git clone https://github.com/sbwml/luci-app-mentohust.git package/chajian/mentoh
 #git clone https://github.com/maxmib/luci-app-msd-lite.git package/chajian/msd_lite
 git clone https://github.com/gtolog/openwrt-msd_lite.git package/chajian/msd_lite
 
+# 拉取 rtp2httpd、luci-app-rtp2httpd
+git clone https://github.com/stackia/rtp2httpd.git -b stable package/chajian/rtp2httpd
+#git clone https://github.com/xuanranran/openwrt-rtp2httpd.git package/chajian/rtp2httpd
+
 # 拉取 OpenAppFilter、luci-app-oaf
 git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppFilter
 
@@ -42,7 +46,8 @@ git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppF
 rm -rf feeds/lienol/luci-app-socat
 rm -rf package/feeds/lienol/luci-app-socat
 # 拉取新的 luci-app-socat
-git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
+git clone https://github.com/WROIATE/luci-app-socat.git package/chajian/socat/luci-app-socat
+#git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
 
 # 删除自带的 luci-app-tailscale-community
 rm -rf feeds/luci/applications/luci-app-tailscale-community
@@ -50,11 +55,9 @@ rm -rf package/feeds/luci/luci-app-tailscale-community
 # 拉取新的 luci-app-tailscale-community
 git clone https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community.git package/chajian/tailscale
 
-# 拉取 luci-theme-aurora
-git clone https://github.com/eamonxg/luci-theme-aurora.git package/chajian/aurora/luci-theme-aurora
-# 拉取 luci-app-aurora-config
-git clone https://github.com/eamonxg/luci-app-aurora-config.git package/chajian/aurora/luci-app-aurora-config
-# 拉取 luci-theme-aurora（自带简易 config 配置）
+# 拉取 luci-theme-aurora、luci-app-aurora-config
+git clone https://github.com/eamonxg/openwrt-aurora.git package/chajian/aurora
+# 拉取 luci-theme-aurora（自带简易 config 插件）
 #git clone https://github.com/SundayRX/luci-theme-aurora.git package/chajian/aurora
 
 # 特殊的替换配置

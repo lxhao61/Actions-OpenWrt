@@ -31,10 +31,6 @@ git clone https://github.com/EasyTier/luci-app-easytier.git package/chajian/easy
 # 拉取锐捷认证
 git clone https://github.com/sbwml/luci-app-mentohust.git package/chajian/mentohust
 
-# 拉取 msd_lite、luci-app-msd_lite
-#git clone https://github.com/maxmib/luci-app-msd-lite.git package/chajian/msd_lite
-git clone https://github.com/gtolog/openwrt-msd_lite.git package/chajian/msd_lite
-
 # 拉取 OpenAppFilter、luci-app-oaf
 git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppFilter
 
@@ -42,7 +38,8 @@ git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppF
 rm -rf feeds/lienol/luci-app-socat
 rm -rf package/feeds/lienol/luci-app-socat
 # 拉取新的 luci-app-socat
-git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
+git clone https://github.com/WROIATE/luci-app-socat.git package/chajian/socat/luci-app-socat
+#git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
 
 # 特殊的替换配置
 ## 删除自带的 golang
