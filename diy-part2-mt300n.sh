@@ -41,7 +41,8 @@ rm -rf package/feeds/packages/open-app-filter
 git clone https://github.com/destan19/OpenAppFilter.git package/chajian/OpenAppFilter
 
 # 拉取 luci-app-socat
-git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
+git clone https://github.com/WROIATE/luci-app-socat.git package/chajian/socat/luci-app-socat
+#git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
 
 # 特殊的替换配置
 ## 删除自带的 golang

@@ -62,11 +62,12 @@ rm -rf package/feeds/packages/rtp2httpd
 rm -rf feeds/luci/applications/luci-app-rtp2httpd
 rm -rf package/feeds/luci/luci-app-rtp2httpd
 # 拉取新的 rtp2httpd、luci-app-rtp2httpd
-#git clone https://github.com/stackia/rtp2httpd.git package/chajian/rtp2httpd
-git clone https://github.com/xuanranran/openwrt-rtp2httpd.git package/chajian/rtp2httpd
+git clone https://github.com/stackia/rtp2httpd.git -b stable package/chajian/rtp2httpd
+#git clone https://github.com/xuanranran/openwrt-rtp2httpd.git package/chajian/rtp2httpd
 
 # 拉取 luci-app-socat
-git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
+git clone https://github.com/WROIATE/luci-app-socat.git package/chajian/socat/luci-app-socat
+#git clone https://github.com/chenmozhijin/luci-app-socat.git package/chajian/socat
 
 # 删除自带的 luci-app-tailscale-community
 rm -rf feeds/luci/applications/luci-app-tailscale-community
@@ -89,6 +90,11 @@ rm -rf package/feeds/luci/luci-app-argon-config
 #git clone https://github.com/jerrykuku/luci-app-argon-config.git package/chajian/argon/luci-app-argon-config
 # 拉取新的 luci-theme-argon、luci-app-argon-config
 git clone https://github.com/sbwml/luci-theme-argon.git -b openwrt-25.12-legacy package/chajian/argon
+
+# 拉取 luci-theme-aurora、luci-app-aurora-config
+git clone https://github.com/eamonxg/openwrt-aurora.git package/chajian/aurora
+# 拉取 luci-theme-aurora（自带简易 config 插件）
+#git clone https://github.com/SundayRX/luci-theme-aurora.git package/chajian/aurora
 
 # 特殊的替换配置
 ## 删除自带的 golang
