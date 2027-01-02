@@ -99,6 +99,9 @@ git clone https://github.com/eamonxg/openwrt-aurora.git package/chajian/aurora
 # 拉取 luci-theme-lxinwrt
 git clone https://github.com/52Lxcloud/luci-theme-lxinwrt.git package/chajian/lxinwrt/luci-theme-lxinwrt
 
+# 拉取 luci-theme-maofan、luci-app-maofan
+git clone https://github.com/huladabang/luci-theme-maofan.git package/chajian/maofan
+
 # 特殊的替换配置
 ## 删除自带的 golang
 rm -rf feeds/packages/lang/golang
